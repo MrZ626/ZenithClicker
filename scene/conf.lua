@@ -1049,6 +1049,7 @@ pages[3] = {
             setmetatable(BEST.highScore, Metatable.best_highscore)
             GAME.refreshLockState()
             setmetatable(BEST.speedrun, Metatable.best_speedrun)
+            if not BEST.lowScore then BEST.lowScore = {} end
             setmetatable(BEST.lowScore, Metatable.best_lowscore)
             if STAT.system ~= SYSTEM then
                 STAT.system = SYSTEM
