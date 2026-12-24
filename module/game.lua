@@ -866,7 +866,7 @@ function GAME.incrementPrompt(prompt, value)
                 GAME.reviveTime = false
                 GAME.switch_sickness = 0
                 GAME.achv_maxReviveH = max(GAME.achv_maxReviveH or 0, GAME.roundHeight)
-                if GAME.fatigueSet == Fatigue.rDP and GAME.fatigue > 19 then IssueAchv('benevolent_ambition') end
+                if GAME.fatigueSet == Fatigue.rDP and GAME.fatigue >= 145 then IssueAchv('benevolent_ambition') end
             end
         end
         t.progObj:set(floor(t.progress) .. "/" .. t.target)
